@@ -1,0 +1,11 @@
+
+Relatório de Previsão de Desemprego (Fictício)
+-----------------------------------------------
+Período: 2010–2025
+
+Métricas do Modelo:
+- Erro Médio Absoluto (MAE): 2.78
+- R² (Qualidade do Ajuste): -0.78
+
+O modelo foi treinado com dados econômicos simulados e demonstra como mudanças no PIB, inflação e consumo
+podem influenciar a taxa de desemprego.
